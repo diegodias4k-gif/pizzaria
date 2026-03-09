@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>QPizza</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container topo">
+      <div class="logo">
+        <div class="logo-icon">🍕</div>
+        <div>
+          <h1>QPizza</h1>
+          <p>As melhores pizzas da cidade</p>
+        </div>
+      </div>
+
+      <nav class="menu">
+        <a href="#inicio">Início</a>
+        <a href="#cardapio">Cardápio</a>
+        <a href="#contato">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero" id="inicio">
+    <div class="container hero-content">
+      <h2>Sabor de verdade em cada fatia</h2>
+      <p>Escolha suas pizzas, adicione ao carrinho e finalize no WhatsApp.</p>
+      <a href="#cardapio" class="btn-hero">Ver Cardápio</a>
+    </div>
+  </section>
+
+  <section class="cardapio" id="cardapio">
+    <div class="container">
+      <h2 class="titulo">Nosso Cardápio</h2>
+      <p class="subtitulo">Escolha entre 10 sabores especiais</p>
+
+      <div class="conteudo-principal">
+        <div class="pizzas-grid">
+
+          <div class="pizza-card">
+            <img src="assets/1.jpg" alt="Pizza Calabresa">
+            <div class="pizza-info">
+              <h3>Calabresa</h3>
+              <p>Molho, mussarela, calabresa fatiada e cebola.</p>
+              <span class="preco">R$ 39,90</span>
+              <button class="btn-pedir" onclick="adicionarAoCarrinho('Calabresa', 39.90)">Adicionar ao carrinho</button>
+            </div>
+          </div>
+
+          <div class="pizza-card">
+            <img src="assets/2.jpg" alt="Pizza Frango com Catupiry">
+            <div class="pizza-info">
+              <h3>Frango com Catupiry</h3>
+              <p>Molho, mussarela, frango desfiado e catupiry.</p>
+              <span class="preco">R$ 43,90</span>
+              <button class="btn-pedir" onclick="adicionarAoCarrinho('Frango com Catupiry', 43.90)">Adicionar ao carrinho</button>
+            </div>
+          </div>
+
+          <div class="pizza-card">
+            <img src="assets/4.jfif" alt="Pizza Portuguesa">
+            <div class="pizza-info">
+              <h3>Portuguesa</h3>
+              <p>Presunto, ovos, cebola, ervilha e mussarela.</p>
+              <span class="preco">R$ 44,90</span>
+              <button class="btn-pedir" onclick="adicionarAoCarrinho('Portuguesa', 44.90)">Adicionar ao carrinho</button>
+            </div>
+          </div>
+
+          <div class="pizza-card">
+            <img src="assets/5.avif" alt="Pizza Marguerita">
+            <div class="pizza-info">
+              <h3>Marguerita</h3>
+              <p>Mussarela, tomate fresco e manjericão.</p>
+              <span class="preco">R$ 41,90</span>
+              <button class="btn-pedir" onclick="adicionarAoCarrinho('Marguerita', 41.90)">Adicionar ao carrinho</button>
+            </div>
+          </div>
+
+          <div class="pizza-card">
+            <img src="assets/6.jpg" alt="Pizza Quatro Queijos">
+            <div class="pizza-info">
+              <h3>Quatro Queijos</h3>
+              <p>Mussarela, parmesão, provolone e catupiry.</p>
+              <span class="preco">R$ 46,90</span>
+              <button class="btn-pedir" onclick="adicionarAoCarrinho('Quatro Queijos', 46.90)">Adicionar ao carrinho</button>
+            </div>
+          </div>
+
+          <div class="pizza-card">
+            <img src="assets/7.jfif" alt="Pizza Bacon Especial">
+            <div class="pizza-info">
+              <h3>Bacon Especial</h3>
+              <p>Mussarela, bacon crocante e cebola roxa.</p>
+              <span class="preco">R$ 47,90</span>
+              <button class="btn-pedir" onclick="adicionarAoCarrinho('Bacon Especial', 47.90)">Adicionar ao carrinho</button>
+            </div>
+          </div>
+
+          <div class="pizza-card">
+            <img src="assets/8.jpg" alt="Pizza Napolitana">
+            <div class="pizza-info">
+              <h3>Napolitana</h3>
+              <p>Mussarela, tomate, parmesão e molho especial.</p>
+              <span class="preco">R$ 42,90</span>
+              <button class="btn-pedir" onclick="adicionarAoCarrinho('Napolitana', 42.90)">Adicionar ao carrinho</button>
+            </div>
+          </div>
+
+          <div class="pizza-card">
+            <img src="assets/9.jpg" alt="Pizza Moda da Casa">
+            <div class="pizza-info">
+              <h3>Moda da Casa</h3>
+              <p>Calabresa, bacon, cebola e muito recheio.</p>
+              <span class="preco">R$ 48,90</span>
+              <button class="btn-pedir" onclick="adicionarAoCarrinho('Moda da Casa', 48.90)">Adicionar ao carrinho</button>
+            </div>
+          </div>
+
+          <div class="pizza-card">
+            <img src="assets/10.webp" alt="Pizza Chocolate">
+            <div class="pizza-info">
+              <h3>Chocolate</h3>
+              <p>Chocolate cremoso com cobertura especial.</p>
+              <span class="preco">R$ 45,90</span>
+              <button class="btn-pedir" onclick="adicionarAoCarrinho('Chocolate', 45.90)">Adicionar ao carrinho</button>
+            </div>
+          </div>
+
+          <div class="pizza-card">
+            <img src="assets/12.jpg" alt="Pizza Romeu e Julieta">
+            <div class="pizza-info">
+              <h3>Romeu e Julieta</h3>
+              <p>Goiabada cremosa com queijo suave.</p>
+              <span class="preco">R$ 44,90</span>
+              <button class="btn-pedir" onclick="adicionarAoCarrinho('Romeu e Julieta', 44.90)">Adicionar ao carrinho</button>
+            </div>
+          </div>
+
+        </div>
+
+        <aside class="carrinho">
+          <div class="carrinho-topo">
+            <h3>🛒 Seu Carrinho</h3>
+            <span id="quantidadeCarrinho">0 item(s)</span>
+          </div>
+
+          <div class="carrinho-lista" id="carrinhoLista">
+            <p class="vazio">Seu carrinho está vazio.</p>
+          </div>
+
+          <div class="carrinho-rodape">
+            <input type="text" id="nomeCliente" class="campo" placeholder="Seu nome">
+            <input type="text" id="enderecoCliente" class="campo" placeholder="Seu endereço">
+
+            <div class="total">
+              <span>Total:</span>
+              <strong id="totalCarrinho">R$ 0,00</strong>
+            </div>
+
+            <button class="btn-finalizar" onclick="finalizarPedido()">
+              Finalizar no WhatsApp
+            </button>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section class="contato" id="contato">
+    <div class="container contato-box">
+      <h2>Faça seu pedido</h2>
+      <p>Escolha as pizzas, confira o carrinho e envie pelo WhatsApp.</p>
+      <a href="https://wa.me/5527996134111" target="_blank" class="btn-whats">Chamar no WhatsApp</a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <p><strong>QPizza</strong> • Rua das Pizzas, 123 • Aberto todos os dias das 18h às 23h</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
